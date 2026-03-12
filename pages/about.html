@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Food Scout — Young Creative Team, Bangalore</title>
+  <meta name="description" content="Meet the Food Scout team — a young, energetic crew of food lovers and content creators based in Bangalore, dedicated to showcasing the city's best cafes." />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <style>
+    .about-story {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-2xl);
+      align-items: center;
+    }
+
+    .about-story-visual {
+      position: relative;
+    }
+
+    .about-img-main {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: linear-gradient(160deg, var(--charcoal-80) 0%, var(--charcoal) 100%);
+      border-radius: var(--radius-xl);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      opacity: 0.5;
+    }
+
+    .about-img-accent {
+      position: absolute;
+      bottom: -2rem;
+      right: -2rem;
+      width: 55%;
+      aspect-ratio: 1;
+      background: var(--cream);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      box-shadow: var(--shadow-lg);
+      border: 4px solid var(--off-white);
+    }
+
+    .about-img-tag {
+      position: absolute;
+      top: var(--space-md);
+      left: -var(--space-md);
+      background: var(--red);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-full);
+      font-size: 0.8rem;
+      font-weight: 500;
+      left: -1rem;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+    }
+
+    .value-item {
+      padding: var(--space-lg);
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border-left: 3px solid var(--red);
+    }
+
+    .value-icon { font-size: 1.8rem; margin-bottom: var(--space-sm); }
+    .value-item h4 { margin-bottom: 0.4rem; }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-lg);
+    }
+
+    .team-card {
+      text-align: center;
+    }
+
+    .team-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--red) 0%, var(--charcoal) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      margin: 0 auto var(--space-md);
+      box-shadow: var(--shadow-md);
+    }
+
+    .team-card h4 { margin-bottom: 0.25rem; }
+    .team-card .role {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      color: var(--red);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .team-card p { font-size: 0.85rem; }
+
+    @media (max-width: 768px) {
+      .about-story { grid-template-columns: 1fr; }
+      .about-story-visual { display: none; }
+      .values-grid, .team-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <span class="nav-logo-text">Food Scout</span>
+      <span class="nav-logo-sub">Bangalore</span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Blog</a>
+      <a href="testimonials.html">Reviews</a>
+      <a href="contact.html" class="nav-cta">Work With Us →</a>
+    </div>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-mobile">
+  <a href="../index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="blog.html">Blog</a>
+  <a href="testimonials.html">Reviews</a>
+  <a href="contact.html">Work With Us →</a>
+</div>
+
+<!-- Hero -->
+<section class="page-hero">
+  <div class="container">
+    <span class="overline">Our Story</span>
+    <h1 class="mt-sm">We're Just Really Into<br><em style="color:var(--red);">Good Food.</em></h1>
+    <p class="mt-sm">A young team of Bangaloreans on a mission to discover, document, and celebrate the city's most incredible food experiences.</p>
+  </div>
+</section>
+
+<!-- Story -->
+<section class="section">
+  <div class="container">
+    <div class="about-story">
+      <div>
+        <span class="overline">Who We Are</span>
+        <h2 class="mt-sm">Born from a love of <em class="display-text">Bangalore's food scene</em></h2>
+        <div class="divider mt-md"></div>
+        <p class="lead mt-md">Food Scout started as a passion project — a few friends who couldn't stop talking about the new cafe that just opened in Indiranagar, or the hidden gem tucked away in Jayanagar.</p>
+        <p class="mt-md">We realized Bangalore's food scene was growing faster than anyone could keep up with, and the best spots were often undiscovered. So we picked up our cameras and started scouting.</p>
+        <p class="mt-md">Today, Food Scout is a creative studio that helps restaurants and cafes grow their digital presence through content that's genuinely beautiful, authentic, and engaging. We're not just content creators — we're food obsessives who happen to be good with a camera.</p>
+        <div class="flex gap-md mt-lg" style="flex-wrap:wrap;">
+          <a href="portfolio.html" class="btn btn-primary">Our Portfolio →</a>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div class="about-story-visual reveal">
+        <div class="about-img-main">☕</div>
+        <div class="about-img-accent">📸</div>
+        <div class="about-img-tag">Est. Bangalore, 2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="section section--cream">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="overline">What We Believe</span>
+      <h2>Our <em class="display-text">Values</em></h2>
+    </div>
+    <div class="values-grid mt-xl">
+      <div class="value-item reveal">
+        <div class="value-icon">🎨</div>
+        <h4>Aesthetics Matter</h4>
+        <p>Every frame, every transition, every caption — we obsess over the details because your brand deserves content that looks as good as your food tastes.</p>
+      </div>
+      <div class="value-item reveal reveal-delay-1">
+        <div class="value-icon">⚡</div>
+        <h4>Always Improving</h4>
+        <p>We're a young team and we embrace that. We learn from every shoot, every reel, every collaboration to get better for our clients every day.</p>
+      </div>
+      <div class="value-item reveal reveal-delay-2">
+        <div class="value-icon">🤝</div>
+        <h4>Genuine Partnerships</h4>
+        <p>We only work with places we genuinely love. When we feature your cafe, it's because we believe in what you're doing — and that authenticity shows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="overline">The Squad</span>
+      <h2>The Faces Behind <em class="display-text">Food Scout</em></h2>
+    </div>
+    <div class="team-grid mt-xl">
+      <div class="team-card reveal">
+        <div class="team-avatar">🎬</div>
+        <h4>Your Name</h4>
+        <span class="role">Founder & Creative Director</span>
+        <p>The vision behind Food Scout. Obsessed with good light, better coffee, and content that earns its place on the feed.</p>
+      </div>
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-avatar">📸</div>
+        <h4>Team Member</h4>
+        <span class="role">Videographer & Editor</span>
+        <p>Behind every great reel is someone who knows how to make a latte look cinematic. That's them.</p>
+      </div>
+      <div class="team-card reveal reveal-delay-2">
+        <div class="team-avatar">✍️</div>
+        <h4>Team Member</h4>
+        <span class="role">Content Strategist</span>
+        <p>The words behind the visuals. From captions that convert to strategies that grow, they make every post count.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="section--dark" style="padding:var(--space-2xl) 0;">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat-item"><div class="stat-number" data-count="50" data-suffix="+">0+</div><div class="stat-label">Spots Scouted</div></div>
+      <div class="stat-item"><div class="stat-number" data-count="100" data-suffix="K+">0</div><div class="stat-label">Views Generated</div></div>
+      <div class="stat-item"><div class="stat-number" data-count="12" data-suffix="+">0+</div><div class="stat-label">Brand Clients</div></div>
+      <div class="stat-item"><div class="stat-number" data-count="1" data-suffix="">0</div><div class="stat-label">City. Endless Stories.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Want to be part of the story?</h2>
+      <p>Whether you're a cafe wanting more footfall or a food lover wanting to collaborate — we'd love to hear from you.</p>
+      <a href="contact.html" class="btn" style="background:var(--white);color:var(--red);font-weight:600;">Let's Connect →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Food Scout</div>
+        <p>Curating Bangalore's most aesthetic cafes and restaurants through creative content.</p>
+        <div class="footer-social">
+          <a href="INSTAGRAM_URL" target="_blank">📷</a>
+          <a href="YOUTUBE_URL" target="_blank">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Navigate</h5><ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Services</h5><ul>
+        <li><a href="services.html">Feature Reel</a></li>
+        <li><a href="services.html">Monthly Management</a></li>
+        <li><a href="services.html">Campaign Package</a></li>
+        <li><a href="contact.html">Custom Quote</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="contact.html">Work With Us</a></li>
+        <li><a href="testimonials.html">Client Reviews</a></li>
+        <li><a href="mailto:hello@foodscout.in">hello@foodscout.in</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Food Scout Bangalore. All rights reserved.</span>
+      <span>Made with ❤️ in Bangalore</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

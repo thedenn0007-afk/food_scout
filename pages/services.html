@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Food Scout | Restaurant Social Media Management Bangalore</title>
+  <meta name="description" content="Food Scout offers restaurant and cafe content creation, Instagram page management, and campaign packages in Bangalore. Affordable, high-quality social media services." />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <style>
+    .services-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+    }
+
+    .service-card-full {
+      border: 1.5px solid var(--cream-dark);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: var(--white);
+      transition: transform var(--trans-mid), box-shadow var(--trans-mid);
+    }
+
+    .service-card-full:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-card-full.featured {
+      border-color: var(--red);
+      box-shadow: 0 0 0 2px rgba(230,51,41,0.15);
+    }
+
+    .service-card-header {
+      padding: var(--space-lg) var(--space-lg) 0;
+    }
+
+    .service-card-header .badge {
+      background: var(--red);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      display: inline-block;
+      margin-bottom: var(--space-sm);
+    }
+
+    .service-card-header h3 { margin-bottom: 0.4rem; }
+    .service-card-header p { font-size: 0.9rem; margin-bottom: var(--space-md); }
+
+    .service-price-block {
+      padding: var(--space-sm) var(--space-lg);
+      background: var(--cream);
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .price-big {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .price-period {
+      font-size: 0.85rem;
+      color: var(--charcoal-60);
+    }
+
+    .service-features-list {
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .service-features-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--cream-dark);
+      font-size: 0.88rem;
+      color: var(--charcoal-80);
+    }
+
+    .service-features-list li:last-child { border-bottom: none; }
+
+    .check { color: var(--red); font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+
+    .service-card-footer-block {
+      padding: var(--space-md) var(--space-lg) var(--space-lg);
+    }
+
+    .addon-section {
+      background: var(--charcoal);
+      border-radius: var(--radius-xl);
+      padding: var(--space-xl);
+      margin-top: var(--space-2xl);
+    }
+
+    .addon-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+
+    .addon-item {
+      background: rgba(255,255,255,0.06);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .addon-item h4 { color: var(--white); font-size: 1rem; margin-bottom: 0.4rem; }
+    .addon-item p { font-size: 0.82rem; color: rgba(245,240,235,0.5); margin-bottom: 0.5rem; }
+    .addon-price { font-family: var(--font-display); font-size: 1.3rem; color: var(--red); font-weight: 700; }
+
+    .faq-list { margin-top: var(--space-xl); }
+    .faq-item {
+      border-bottom: 1px solid var(--cream-dark);
+      padding: var(--space-md) 0;
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: none;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+
+    .faq-arrow { color: var(--red); font-size: 1.2rem; transition: transform var(--trans-fast); }
+    .faq-item.open .faq-arrow { transform: rotate(45deg); }
+    .faq-answer { display: none; padding-top: var(--space-sm); font-size: 0.9rem; color: var(--charcoal-60); line-height: 1.75; }
+    .faq-item.open .faq-answer { display: block; }
+
+    @media (max-width: 900px) {
+      .services-hero-grid { grid-template-columns: 1fr; }
+      .addon-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .addon-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <span class="nav-logo-text">Food Scout</span>
+      <span class="nav-logo-sub">Bangalore</span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+      <a href="testimonials.html">Reviews</a><a href="contact.html" class="nav-cta">Work With Us →</a>
+    </div>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-mobile">
+  <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+  <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+  <a href="testimonials.html">Reviews</a><a href="contact.html">Work With Us →</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="overline">What We Offer</span>
+    <h1 class="mt-sm">Services</h1>
+    <p class="mt-sm">Transparent pricing, creative content, and real results for Bangalore's cafes and restaurants.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="overline">Pricing Plans</span>
+      <h2>Choose your <em class="display-text">package</em></h2>
+      <p style="max-width:500px;margin:0.75rem auto 0;color:var(--charcoal-60);">No hidden costs. No long contracts. Just creative content that works for your business.</p>
+    </div>
+
+    <div class="services-hero-grid">
+      <!-- Plan 1 -->
+      <div class="service-card-full reveal">
+        <div class="service-card-header">
+          <div class="service-icon">📸</div>
+          <h3>Feature Reel</h3>
+          <p>One powerful reel to introduce your space to Bangalore's food community. Perfect for new cafes or a one-time feature.</p>
+        </div>
+        <div class="service-price-block">
+          <span class="price-big">₹5,000</span>
+          <span class="price-period">/ one-time</span>
+        </div>
+        <ul class="service-features-list">
+          <li><span class="check">✓</span> Visit & shoot at your location</li>
+          <li><span class="check">✓</span> 1 edited Instagram Reel (30–60 sec)</li>
+          <li><span class="check">✓</span> Published on @foodscout.blr</li>
+          <li><span class="check">✓</span> Caption & hashtag strategy</li>
+          <li><span class="check">✓</span> Raw files delivered to you</li>
+          <li><span class="check">✓</span> Turnaround in 5–7 days</li>
+        </ul>
+        <div class="service-card-footer-block">
+          <a href="contact.html" class="btn btn-outline" style="width:100%; justify-content:center;">Book Feature →</a>
+        </div>
+      </div>
+
+      <!-- Plan 2 (Featured) -->
+      <div class="service-card-full featured reveal reveal-delay-1">
+        <div class="service-card-header">
+          <span class="badge">⭐ Most Popular</span>
+          <div class="service-icon">🚀</div>
+          <h3>Monthly Management</h3>
+          <p>Consistent, high-quality content every month. Full Instagram management so you can focus on your food.</p>
+        </div>
+        <div class="service-price-block" style="background:rgba(230,51,41,0.06);">
+          <span class="price-big" style="color:var(--red);">₹15,000</span>
+          <span class="price-period">/ month</span>
+        </div>
+        <ul class="service-features-list">
+          <li><span class="check">✓</span> 2 shoots per month at your location</li>
+          <li><span class="check">✓</span> 4 Reels + 8 Stories per month</li>
+          <li><span class="check">✓</span> Full caption & hashtag writing</li>
+          <li><span class="check">✓</span> Scheduling & publishing</li>
+          <li><span class="check">✓</span> DM & comment management</li>
+          <li><span class="check">✓</span> Monthly performance report</li>
+          <li><span class="check">✓</span> Featured on @foodscout.blr</li>
+          <li><span class="check">✓</span> 3-month minimum for best results</li>
+        </ul>
+        <div class="service-card-footer-block">
+          <a href="contact.html" class="btn btn-primary" style="width:100%; justify-content:center;">Start Managing →</a>
+        </div>
+      </div>
+
+      <!-- Plan 3 -->
+      <div class="service-card-full reveal reveal-delay-2">
+        <div class="service-card-header">
+          <div class="service-icon">🎯</div>
+          <h3>Campaign Package</h3>
+          <p>A high-impact content campaign for a launch, seasonal push, or special event. Strategy-first approach.</p>
+        </div>
+        <div class="service-price-block">
+          <span class="price-big">₹25,000</span>
+          <span class="price-period">/ campaign</span>
+        </div>
+        <ul class="service-features-list">
+          <li><span class="check">✓</span> Strategy session & mood board</li>
+          <li><span class="check">✓</span> 3 dedicated shoots</li>
+          <li><span class="check">✓</span> 6 Reels + 15 Stories</li>
+          <li><span class="check">✓</span> Campaign-specific captions</li>
+          <li><span class="check">✓</span> Scheduling for 4–6 weeks</li>
+          <li><span class="check">✓</span> Feature on @foodscout.blr</li>
+          <li><span class="check">✓</span> End-of-campaign analytics report</li>
+          <li><span class="check">✓</span> All raw files included</li>
+        </ul>
+        <div class="service-card-footer-block">
+          <a href="contact.html" class="btn btn-outline" style="width:100%; justify-content:center;">Plan Campaign →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add-ons -->
+    <div class="addon-section reveal mt-xl">
+      <span class="overline" style="color:rgba(245,240,235,0.5);">Extras</span>
+      <h2 style="color:var(--cream); margin-top:0.5rem;">Add-On Services</h2>
+      <div class="addon-grid">
+        <div class="addon-item">
+          <h4>📹 Extra Reel</h4>
+          <p>Additional edited reel beyond your package</p>
+          <div class="addon-price">₹2,500</div>
+        </div>
+        <div class="addon-item">
+          <h4>🖼️ Still Photography</h4>
+          <p>10 edited food/ambience photos</p>
+          <div class="addon-price">₹3,500</div>
+        </div>
+        <div class="addon-item">
+          <h4>📊 Analytics Audit</h4>
+          <p>Full Instagram account audit + growth roadmap</p>
+          <div class="addon-price">₹2,000</div>
+        </div>
+        <div class="addon-item">
+          <h4>🎨 Menu Design</h4>
+          <p>Digital menu design for Instagram / WhatsApp</p>
+          <div class="addon-price">₹4,000</div>
+        </div>
+        <div class="addon-item">
+          <h4>📍 Google Profile</h4>
+          <p>Google Business Profile setup and optimisation</p>
+          <div class="addon-price">₹1,500</div>
+        </div>
+        <div class="addon-item">
+          <h4>🤝 Influencer Feature</h4>
+          <p>Coordinate with food influencer for collab post</p>
+          <div class="addon-price">Custom</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div style="max-width: 720px; margin: 0 auto; padding-top: var(--space-2xl);">
+      <div class="text-center">
+        <span class="overline">FAQ</span>
+        <h2 class="mt-sm">Common <em class="display-text">Questions</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">Do you only work with cafes in Bangalore? <span class="faq-arrow">+</span></div>
+          <div class="faq-answer">Primarily, yes — we're based in Bangalore and love exploring the local scene. But we do travel for special projects. Reach out and we'll figure it out.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">How long before I see results? <span class="faq-arrow">+</span></div>
+          <div class="faq-answer">Feature reels often see engagement immediately after posting. For page management, meaningful growth typically shows in 2–3 months of consistent content. We'll track everything and report monthly.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Do I need a big Instagram following to work with you? <span class="faq-arrow">+</span></div>
+          <div class="faq-answer">Not at all! We've helped pages go from 0 to thousands of followers. What matters is the quality of your space and food — we handle the content and growth strategy.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">What's included in a shoot day? <span class="faq-arrow">+</span></div>
+          <div class="faq-answer">We visit your location for 2–3 hours, shoot video and stills, work with your team on any specific requests, and handle all post-production. You don't need to worry about anything.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Can I get a custom package? <span class="faq-arrow">+</span></div>
+          <div class="faq-answer">Absolutely! Every business is different. Contact us and describe what you're looking for — we'll put together a proposal tailored to your goals and budget.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Not sure which plan is right for you?</h2>
+      <p>Drop us a message and we'll recommend the best fit for your cafe or restaurant — no pressure.</p>
+      <a href="contact.html" class="btn" style="background:var(--white);color:var(--red);font-weight:600;">Talk to Us →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo">Food Scout</div>
+        <p>Curating Bangalore's most aesthetic cafes through creative content.</p>
+        <div class="footer-social"><a href="INSTAGRAM_URL">📷</a><a href="YOUTUBE_URL">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Navigate</h5><ul>
+        <li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li><li><a href="gallery.html">Gallery</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Services</h5><ul>
+        <li><a href="services.html">Feature Reel</a></li><li><a href="services.html">Monthly Management</a></li>
+        <li><a href="services.html">Campaign Package</a></li><li><a href="contact.html">Custom Quote</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="contact.html">Work With Us</a></li>
+        <li><a href="mailto:hello@foodscout.in">hello@foodscout.in</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Food Scout Bangalore.</span><span>Made with ❤️ in Bangalore</span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-question').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>

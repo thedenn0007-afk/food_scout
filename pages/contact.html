@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Food Scout — Work With Us | Bangalore</title>
+  <meta name="description" content="Get in touch with Food Scout Bangalore to feature your cafe, start a monthly content package, or discuss a campaign. We'd love to hear from you." />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <style>
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+
+    .contact-info {}
+
+    .contact-info-item {
+      display: flex;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+
+    .contact-info-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background: rgba(230,51,41,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .contact-info-text h5 { margin-bottom: 0.2rem; }
+    .contact-info-text a, .contact-info-text p { font-size: 0.9rem; color: var(--charcoal-60); }
+    .contact-info-text a:hover { color: var(--red); }
+
+    .contact-form-card {
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-form-card h3 { margin-bottom: 0.4rem; }
+    .contact-form-card p { font-size: 0.9rem; color: var(--charcoal-60); margin-bottom: var(--space-lg); }
+
+    .inquiry-types {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    .inquiry-type {
+      border: 1.5px solid var(--cream-dark);
+      border-radius: var(--radius-md);
+      padding: 0.75rem;
+      text-align: center;
+      cursor: none;
+      transition: var(--trans-fast);
+    }
+
+    .inquiry-type:hover, .inquiry-type.selected {
+      border-color: var(--red);
+      background: rgba(230,51,41,0.05);
+    }
+
+    .inquiry-type .emoji { font-size: 1.4rem; display: block; margin-bottom: 0.3rem; }
+    .inquiry-type span { font-size: 0.75rem; font-weight: 500; color: var(--charcoal-80); }
+
+    .working-hours {
+      background: var(--cream);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+
+    .working-hours h5 { margin-bottom: var(--space-sm); }
+    .working-hours p { font-size: 0.85rem; color: var(--charcoal-60); line-height: 1.8; }
+
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns: 1fr; }
+      .inquiry-types { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .inquiry-types { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <span class="nav-logo-text">Food Scout</span>
+      <span class="nav-logo-sub">Bangalore</span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+      <a href="testimonials.html">Reviews</a><a href="contact.html" class="nav-cta">Work With Us →</a>
+    </div>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-mobile">
+  <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+  <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+  <a href="testimonials.html">Reviews</a><a href="contact.html">Work With Us →</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="overline">Say Hello</span>
+    <h1 class="mt-sm">Let's Create Something <em style="color:var(--red);">Great</em></h1>
+    <p class="mt-sm">Whether you're a cafe owner, food brand, or someone who wants to collaborate — our DMs (and inbox) are always open.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+      <!-- Left Info -->
+      <div class="reveal">
+        <span class="overline">Contact Details</span>
+        <h2 class="mt-sm" style="font-size:2rem;">We're friendly,<br><em class="display-text">promise.</em></h2>
+        <div class="divider mt-md"></div>
+        <p class="mt-md" style="font-size:0.95rem; color:var(--charcoal-60);">Got a cafe you want featured? Planning a launch campaign? Just want to say hi? We typically respond within 24 hours.</p>
+
+        <div style="margin-top: var(--space-xl);">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📧</div>
+            <div class="contact-info-text">
+              <h5>Email Us</h5>
+              <a href="mailto:hello@foodscout.in">hello@foodscout.in</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📷</div>
+            <div class="contact-info-text">
+              <h5>Instagram DM</h5>
+              <a href="INSTAGRAM_URL" target="_blank">@foodscout.blr</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-text">
+              <h5>Based In</h5>
+              <p>Bangalore, Karnataka<br>We shoot across the city</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="working-hours">
+          <h5>Response Times</h5>
+          <p>
+            📬 Email — within 24 hours<br>
+            📱 Instagram DM — within a few hours<br>
+            📞 WhatsApp — add your number here
+          </p>
+        </div>
+
+        <!-- Trust signals -->
+        <div style="margin-top: var(--space-lg); padding: var(--space-md); border: 1.5px solid var(--cream-dark); border-radius: var(--radius-lg);">
+          <p style="font-size:0.82rem; color:var(--charcoal-60); text-align:center; line-height:1.8;">
+            ⭐ 4.9/5 from 20+ clients &nbsp;·&nbsp; 50+ cafes featured &nbsp;·&nbsp; Bangalore-based team
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-card reveal reveal-delay-1">
+        <h3>Send Us a Message</h3>
+        <p>Fill out the form below and we'll get back to you quickly.</p>
+
+        <!-- Inquiry Type -->
+        <div class="inquiry-types" id="inquiry-types">
+          <div class="inquiry-type selected" data-type="Feature Reel">
+            <span class="emoji">📸</span>
+            <span>Feature Reel</span>
+          </div>
+          <div class="inquiry-type" data-type="Monthly Management">
+            <span class="emoji">🚀</span>
+            <span>Management</span>
+          </div>
+          <div class="inquiry-type" data-type="Campaign">
+            <span class="emoji">🎯</span>
+            <span>Campaign</span>
+          </div>
+          <div class="inquiry-type" data-type="Collaboration">
+            <span class="emoji">🤝</span>
+            <span>Collab</span>
+          </div>
+          <div class="inquiry-type" data-type="General Inquiry">
+            <span class="emoji">💬</span>
+            <span>General</span>
+          </div>
+          <div class="inquiry-type" data-type="Other">
+            <span class="emoji">✨</span>
+            <span>Other</span>
+          </div>
+        </div>
+
+        <form id="contact-form">
+          <input type="hidden" name="inquiry_type" id="inquiry-type-input" value="Feature Reel" />
+          <input type="hidden" name="_subject" value="New inquiry from Food Scout website" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" name="name" class="form-control" placeholder="Priya Sharma" required />
+            </div>
+            <div class="form-group">
+              <label>Business Name</label>
+              <input type="text" name="business" class="form-control" placeholder="Cafe Name" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address *</label>
+              <input type="email" name="email" class="form-control" placeholder="hello@yourcafe.com" required />
+            </div>
+            <div class="form-group">
+              <label>Phone / WhatsApp</label>
+              <input type="tel" name="phone" class="form-control" placeholder="+91 98765 43210" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Location in Bangalore</label>
+            <input type="text" name="location" class="form-control" placeholder="Indiranagar, Koramangala..." />
+          </div>
+
+          <div class="form-group">
+            <label>Tell Us About Your Business *</label>
+            <textarea name="message" class="form-control" placeholder="Tell us about your cafe / restaurant, what kind of content you're looking for, and anything else we should know..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Instagram Handle</label>
+            <input type="text" name="instagram" class="form-control" placeholder="@yourcafe" />
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+            <span class="btn-text">Send Message →</span>
+            <span class="btn-loader" style="display:none;">Sending...</span>
+          </button>
+        </form>
+
+        <div id="form-success" class="form-success" style="display:none;">
+          🎉 Message sent! We'll be in touch within 24 hours.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo">Food Scout</div>
+        <p>Curating Bangalore's most aesthetic cafes through creative content.</p>
+        <div class="footer-social"><a href="INSTAGRAM_URL">📷</a><a href="YOUTUBE_URL">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Navigate</h5><ul>
+        <li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li><li><a href="gallery.html">Gallery</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Services</h5><ul>
+        <li><a href="services.html">Feature Reel</a></li><li><a href="services.html">Monthly Management</a></li>
+        <li><a href="services.html">Campaign Package</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="contact.html">Work With Us</a></li>
+        <li><a href="mailto:hello@foodscout.in">hello@foodscout.in</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Food Scout Bangalore.</span><span>Made with ❤️ in Bangalore</span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/form.js"></script>
+<script>
+  // Inquiry type selector
+  const types = document.querySelectorAll('.inquiry-type');
+  const input = document.getElementById('inquiry-type-input');
+
+  types.forEach(t => {
+    t.addEventListener('click', () => {
+      types.forEach(x => x.classList.remove('selected'));
+      t.classList.add('selected');
+      input.value = t.dataset.type;
+    });
+  });
+</script>
+</body>
+</html>

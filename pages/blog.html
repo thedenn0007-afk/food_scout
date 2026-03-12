@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Food Scout | Best Cafes & Food Spots Bangalore</title>
+  <meta name="description" content="Discover Bangalore's best new cafes, hidden restaurants, and food guides from the Food Scout team. Updated regularly with fresh finds across the city." />
+  <meta name="keywords" content="best new cafes Bangalore 2025, hidden restaurants Bengaluru, aesthetic cafes Indiranagar, food guide Koramangala, where to eat Bangalore" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <style>
+    .blog-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .blog-featured {
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: var(--space-lg);
+      transition: transform var(--trans-mid), box-shadow var(--trans-mid);
+    }
+
+    .blog-featured:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+
+    .blog-featured-img {
+      width: 100%;
+      height: 320px;
+      background: linear-gradient(160deg, var(--charcoal-80) 0%, var(--charcoal) 100%);
+      display: flex; align-items: center; justify-content: center; font-size: 5rem; opacity: 0.5;
+    }
+
+    .blog-featured-body { padding: var(--space-lg); }
+    .blog-featured-meta { display: flex; gap: var(--space-sm); align-items: center; margin-bottom: var(--space-sm); }
+    .blog-featured-meta .date { font-family: var(--font-mono); font-size: 0.72rem; color: var(--charcoal-60); }
+    .blog-featured-body h2 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+    .blog-featured-body p { font-size: 0.95rem; color: var(--charcoal-60); margin-bottom: var(--space-md); }
+
+    .blog-list { display: flex; flex-direction: column; gap: var(--space-md); }
+
+    .sidebar {}
+
+    .sidebar-widget {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md);
+      margin-bottom: var(--space-md);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sidebar-widget h4 {
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--charcoal-60);
+      margin-bottom: var(--space-sm);
+      font-family: var(--font-mono);
+    }
+
+    .sidebar-links li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--cream-dark);
+      font-size: 0.88rem;
+    }
+    .sidebar-links li:last-child { border-bottom: none; }
+    .sidebar-links a { transition: color var(--trans-fast); }
+    .sidebar-links a:hover { color: var(--red); }
+
+    .category-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+    .sidebar-ig {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .sidebar-ig-item {
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, var(--charcoal-80) 0%, var(--charcoal) 100%);
+      display: flex; align-items: center; justify-content: center; font-size: 1.2rem; opacity: 0.5;
+      transition: opacity var(--trans-fast);
+    }
+
+    .sidebar-ig-item:hover { opacity: 0.8; }
+
+    @media (max-width: 900px) {
+      .blog-layout { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <span class="nav-logo-text">Food Scout</span>
+      <span class="nav-logo-sub">Bangalore</span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+      <a href="testimonials.html">Reviews</a><a href="contact.html" class="nav-cta">Work With Us →</a>
+    </div>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-mobile">
+  <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+  <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+  <a href="testimonials.html">Reviews</a><a href="contact.html">Work With Us →</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="overline">Food Stories</span>
+    <h1 class="mt-sm">The Scout <em style="color:var(--red);">Blog</em></h1>
+    <p class="mt-sm">Cafe guides, food finds, and stories from Bangalore's most exciting food spaces.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="blog-layout">
+      <!-- Main Feed -->
+      <div>
+        <!-- Featured Post -->
+        <a href="#" class="blog-featured reveal" style="display:block; text-decoration:none; color:inherit;">
+          <div class="blog-featured-img">☕</div>
+          <div class="blog-featured-body">
+            <div class="blog-featured-meta">
+              <span class="tag tag--red">Cafe Guide</span>
+              <span class="date">December 2024</span>
+            </div>
+            <h2>10 Most Aesthetic Cafes in Bangalore You Need to Visit in 2025</h2>
+            <p>We spent three months exploring every corner of Bangalore to bring you the most photogenic, cozy, and delicious cafes the city has to offer. From hidden rooftop spots to minimalist brew bars.</p>
+            <a href="#" class="btn btn-ghost" style="padding-left:0;">Read Full Guide <span class="arrow">→</span></a>
+          </div>
+        </a>
+
+        <!-- Blog List -->
+        <div class="blog-list">
+          <div class="blog-card reveal">
+            <div class="blog-card-img-placeholder">🥞</div>
+            <div class="blog-card-body">
+              <div class="blog-card-meta"><span class="tag">Brunch</span><span class="date">November 2024</span></div>
+              <h4>The Best Brunch Spots in Koramangala — Tested and Ranked</h4>
+              <p>Lazy Sundays in Koramangala hit different when you know where to go. We tried them all so you don't have to.</p>
+              <a href="#" class="btn btn-ghost mt-sm" style="padding-left:0; font-size:0.85rem;">Read More <span class="arrow">→</span></a>
+            </div>
+          </div>
+
+          <div class="blog-card reveal reveal-delay-1">
+            <div class="blog-card-img-placeholder">🫖</div>
+            <div class="blog-card-body">
+              <div class="blog-card-meta"><span class="tag">Hidden Gems</span><span class="date">October 2024</span></div>
+              <h4>5 Hidden Cafes in Bangalore That Deserve Way More Attention</h4>
+              <p>Some of the best coffee in the city isn't in the most obvious places. Here are our favourite under-the-radar finds.</p>
+              <a href="#" class="btn btn-ghost mt-sm" style="padding-left:0; font-size:0.85rem;">Read More <span class="arrow">→</span></a>
+            </div>
+          </div>
+
+          <div class="blog-card reveal reveal-delay-2">
+            <div class="blog-card-img-placeholder">📱</div>
+            <div class="blog-card-body">
+              <div class="blog-card-meta"><span class="tag">For Cafes</span><span class="date">September 2024</span></div>
+              <h4>Why Your Cafe's Instagram Isn't Growing (And How to Fix It)</h4>
+              <p>Most cafe owners make the same 5 mistakes on Instagram. Here's what we've learned from managing accounts across Bangalore.</p>
+              <a href="#" class="btn btn-ghost mt-sm" style="padding-left:0; font-size:0.85rem;">Read More <span class="arrow">→</span></a>
+            </div>
+          </div>
+
+          <div class="blog-card reveal">
+            <div class="blog-card-img-placeholder">🌿</div>
+            <div class="blog-card-body">
+              <div class="blog-card-meta"><span class="tag">Outdoor Cafes</span><span class="date">August 2024</span></div>
+              <h4>Best Outdoor & Garden Cafes in Bangalore for a Peaceful Escape</h4>
+              <p>Bangalore's weather makes it perfect for outdoor seating year-round. Here are the spaces that make the most of it.</p>
+              <a href="#" class="btn btn-ghost mt-sm" style="padding-left:0; font-size:0.85rem;">Read More <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="sidebar-widget reveal">
+          <h4>Categories</h4>
+          <div class="category-tags">
+            <a href="#" class="tag">Cafe Guide</a>
+            <a href="#" class="tag">Hidden Gems</a>
+            <a href="#" class="tag">Brunch Spots</a>
+            <a href="#" class="tag">For Restaurants</a>
+            <a href="#" class="tag">Social Media Tips</a>
+            <a href="#" class="tag">New Openings</a>
+            <a href="#" class="tag">Outdoor Cafes</a>
+            <a href="#" class="tag">Indiranagar</a>
+            <a href="#" class="tag">Koramangala</a>
+            <a href="#" class="tag">HSR Layout</a>
+          </div>
+        </div>
+
+        <div class="sidebar-widget reveal">
+          <h4>Popular Posts</h4>
+          <ul class="sidebar-links">
+            <li><a href="#">→ 10 Most Aesthetic Cafes in Bangalore 2025</a></li>
+            <li><a href="#">→ Best Brunch in Koramangala</a></li>
+            <li><a href="#">→ Hidden Gems You Haven't Tried</a></li>
+            <li><a href="#">→ Why Your Cafe's Instagram Isn't Growing</a></li>
+            <li><a href="#">→ New Cafe Openings This Month</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget reveal">
+          <h4>Follow @foodscout.blr</h4>
+          <div class="sidebar-ig">
+            <a href="INSTAGRAM_URL" class="sidebar-ig-item">☕</a>
+            <a href="INSTAGRAM_URL" class="sidebar-ig-item">🍜</a>
+            <a href="INSTAGRAM_URL" class="sidebar-ig-item">🥞</a>
+            <a href="INSTAGRAM_URL" class="sidebar-ig-item">🍰</a>
+            <a href="INSTAGRAM_URL" class="sidebar-ig-item">🌮</a>
+            <a href="INSTAGRAM_URL" class="sidebar-ig-item">🫖</a>
+          </div>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-outline mt-md" style="width:100%; justify-content:center; font-size:0.82rem;">Follow on Instagram</a>
+        </div>
+
+        <div class="sidebar-widget reveal" style="background:var(--charcoal);">
+          <h4 style="color:rgba(245,240,235,0.5);">Want to be featured?</h4>
+          <p style="font-size:0.85rem; color:rgba(245,240,235,0.6); margin-bottom:var(--space-sm);">Have a cafe or restaurant in Bangalore that deserves to be on our blog? Let's talk.</p>
+          <a href="contact.html" class="btn btn-primary" style="width:100%; justify-content:center; font-size:0.82rem;">Get in Touch →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo">Food Scout</div>
+        <p>Curating Bangalore's most aesthetic cafes through creative content.</p>
+        <div class="footer-social"><a href="INSTAGRAM_URL">📷</a><a href="YOUTUBE_URL">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Navigate</h5><ul>
+        <li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li><li><a href="gallery.html">Gallery</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Services</h5><ul>
+        <li><a href="services.html">Feature Reel</a></li><li><a href="services.html">Monthly Management</a></li>
+        <li><a href="services.html">Campaign Package</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="contact.html">Work With Us</a></li>
+        <li><a href="mailto:hello@foodscout.in">hello@foodscout.in</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Food Scout Bangalore.</span><span>Made with ❤️ in Bangalore</span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

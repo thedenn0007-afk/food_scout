@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/about", "dest": "/pages/about.html" },
+    { "src": "/portfolio", "dest": "/pages/portfolio.html" },
+    { "src": "/gallery", "dest": "/pages/gallery.html" },
+    { "src": "/services", "dest": "/pages/services.html" },
+    { "src": "/testimonials", "dest": "/pages/testimonials.html" },
+    { "src": "/blog", "dest": "/pages/blog.html" },
+    { "src": "/contact", "dest": "/pages/contact.html" }
+  ]
+}

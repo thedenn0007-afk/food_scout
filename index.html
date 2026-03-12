@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Scout Bangalore — Aesthetic Cafes & Restaurant Content Creation</title>
+  <meta name="description" content="Food Scout curates Bangalore's most aesthetic cafes and restaurants through creative reels and content. Discover hidden food gems and grow your restaurant's digital presence." />
+  <meta name="keywords" content="best cafes Bangalore, aesthetic cafes Bangalore, food vlog Bangalore, restaurant content creation Bangalore, Instagram food page Bangalore, food photography Bangalore, new cafes Bengaluru" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Food Scout — Bangalore's Aesthetic Food Guide" />
+  <meta property="og:description" content="We discover and showcase Bangalore's most aesthetic cafes & restaurants through creative reels and content." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR_DOMAIN.com" />
+  <link rel="canonical" href="https://YOUR_DOMAIN.com" />
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    /* ── HOME-SPECIFIC STYLES ── */
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      background: var(--charcoal);
+      display: flex;
+      align-items: center;
+      padding-top: var(--nav-height);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg-text {
+      position: absolute;
+      font-family: var(--font-display);
+      font-size: clamp(8rem, 18vw, 22rem);
+      font-weight: 700;
+      color: rgba(255,255,255,0.025);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap;
+      pointer-events: none;
+      letter-spacing: -0.05em;
+      user-select: none;
+    }
+
+    .hero-blob-1 {
+      width: 600px; height: 600px;
+      top: -200px; right: -150px;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .hero-blob-2 {
+      width: 400px; height: 400px;
+      bottom: -150px; left: -100px;
+      animation: float 6s ease-in-out infinite 2s;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(230,51,41,0.12);
+      border: 1px solid rgba(230,51,41,0.25);
+      border-radius: var(--radius-full);
+      padding: 0.4rem 1rem;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-eyebrow span {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+
+    .hero-eyebrow .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--red);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 5.5vw, 5.5rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--red);
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: rgba(245,240,235,0.6);
+      line-height: 1.75;
+      max-width: 480px;
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: var(--space-lg);
+      margin-top: var(--space-xl);
+      padding-top: var(--space-lg);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+    }
+
+    .hero-stat-num .red { color: var(--red); }
+    .hero-stat-label { font-size: 0.78rem; color: rgba(245,240,235,0.45); margin-top: 0.25rem; }
+
+    /* Hero Right - Reel Preview */
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    .reel-mockup {
+      width: 280px;
+      height: 490px;
+      background: var(--charcoal-80);
+      border-radius: 28px;
+      border: 2px solid rgba(255,255,255,0.1);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
+    }
+
+    .reel-mockup-inner {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, #2a1a1a 0%, var(--charcoal) 50%, #1a0a0a 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      position: relative;
+    }
+
+    .reel-emoji { font-size: 3rem; }
+
+    .reel-mockup-label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.15em;
+      color: rgba(255,255,255,0.3);
+      text-transform: uppercase;
+    }
+
+    .reel-badge {
+      position: absolute;
+      bottom: var(--space-md);
+      left: var(--space-sm);
+      right: var(--space-sm);
+      background: rgba(26,26,26,0.85);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 0.75rem 1rem;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .reel-badge-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 0.15rem;
+    }
+
+    .reel-badge-sub {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.45);
+      font-family: var(--font-mono);
+    }
+
+    .reel-badge-views {
+      position: absolute;
+      top: 0.75rem;
+      right: 1rem;
+      background: var(--red);
+      color: white;
+      font-size: 0.65rem;
+      font-family: var(--font-mono);
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-full);
+    }
+
+    .reel-mockup-notch {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 8px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 4px;
+    }
+
+    /* Floating cards around reel */
+    .reel-float-card {
+      position: absolute;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 0.6rem 0.9rem;
+      box-shadow: var(--shadow-md);
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--charcoal);
+      white-space: nowrap;
+    }
+
+    .reel-float-card.likes { top: 20%; right: -110px; animation: float 4s ease-in-out infinite; }
+    .reel-float-card.views { bottom: 35%; left: -120px; animation: float 5s ease-in-out infinite 1s; }
+    .reel-float-card span { color: var(--red); font-weight: 700; }
+
+    .hero-visual-wrap {
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Featured In */
+    .featured-in {
+      background: var(--charcoal-80);
+      padding: var(--space-lg) 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .featured-in-inner {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xl);
+    }
+
+    .featured-label {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(245,240,235,0.3);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .featured-logos {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xl);
+      opacity: 0.35;
+      filter: grayscale(1) brightness(2);
+    }
+
+    .featured-logo-item {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: -0.01em;
+    }
+
+    /* How it works */
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-md);
+      position: relative;
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 48px;
+      left: calc(12.5% + 24px);
+      right: calc(12.5% + 24px);
+      height: 1px;
+      background: var(--cream-dark);
+    }
+
+    .process-step {
+      text-align: center;
+      padding: var(--space-md);
+    }
+
+    .process-num {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--cream);
+      border: 2px solid var(--cream-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin: 0 auto var(--space-md);
+      transition: background var(--trans-mid), border-color var(--trans-mid), color var(--trans-mid);
+      position: relative;
+      z-index: 1;
+      background: var(--off-white);
+    }
+
+    .process-step:hover .process-num {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+    }
+
+    .process-step h4 { margin-bottom: 0.5rem; }
+    .process-step p { font-size: 0.85rem; }
+
+    /* Featured Work Strip */
+    .work-strip {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 1px;
+      background: var(--charcoal);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .work-strip-item {
+      aspect-ratio: 3/4;
+      position: relative;
+      overflow: hidden;
+      background: var(--charcoal-80);
+      cursor: none;
+    }
+
+    .work-strip-item:first-child { aspect-ratio: auto; }
+
+    .work-strip-placeholder {
+      width: 100%; height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      background: linear-gradient(160deg, var(--charcoal-80) 0%, var(--charcoal) 100%);
+      transition: transform 0.5s var(--ease);
+    }
+
+    .work-strip-placeholder .emoji { font-size: 2.5rem; opacity: 0.5; }
+
+    .work-strip-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(230,51,41,0.8) 0%, transparent 50%);
+      opacity: 0;
+      transition: opacity var(--trans-mid);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: var(--space-md);
+    }
+
+    .work-strip-item:hover .work-strip-placeholder { transform: scale(1.05); }
+    .work-strip-item:hover .work-strip-overlay { opacity: 1; }
+
+    .work-strip-overlay h4 { color: var(--white); font-size: 1rem; }
+    .work-strip-overlay span { color: rgba(255,255,255,0.7); font-size: 0.75rem; font-family: var(--font-mono); }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: var(--red);
+      padding: var(--space-xl) 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner::before {
+      content: 'Food Scout';
+      position: absolute;
+      font-family: var(--font-display);
+      font-size: 12rem;
+      font-weight: 700;
+      color: rgba(255,255,255,0.06);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .cta-banner-inner {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .cta-banner h2 { color: var(--white); margin-bottom: var(--space-sm); }
+    .cta-banner p { color: rgba(255,255,255,0.75); max-width: 520px; margin: 0 auto var(--space-lg); font-size: 1.05rem; }
+
+    @media (max-width: 900px) {
+      .hero-content { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .process-steps { grid-template-columns: 1fr 1fr; }
+      .process-steps::before { display: none; }
+      .work-strip { grid-template-columns: 1fr; }
+      .work-strip-item { aspect-ratio: 4/3; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Page Loader -->
+<div class="page-loader">
+  <div class="loader-text">Food <span>Scout</span></div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="/" class="nav-logo">
+      <span class="nav-logo-text">Food Scout</span>
+      <span class="nav-logo-sub">Bangalore</span>
+    </a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="pages/about.html">About</a>
+      <a href="pages/portfolio.html">Portfolio</a>
+      <a href="pages/services.html">Services</a>
+      <a href="pages/gallery.html">Gallery</a>
+      <a href="pages/blog.html">Blog</a>
+      <a href="pages/testimonials.html">Reviews</a>
+      <a href="pages/contact.html" class="nav-cta">Work With Us →</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="nav-mobile">
+  <a href="/">Home</a>
+  <a href="pages/about.html">About</a>
+  <a href="pages/portfolio.html">Portfolio</a>
+  <a href="pages/services.html">Services</a>
+  <a href="pages/gallery.html">Gallery</a>
+  <a href="pages/blog.html">Blog</a>
+  <a href="pages/testimonials.html">Reviews</a>
+  <a href="pages/contact.html">Work With Us →</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="blob-bg blob-red hero-blob-1"></div>
+  <div class="blob-bg blob-red hero-blob-2"></div>
+  <div class="hero-bg-text" aria-hidden="true">SCOUT</div>
+
+  <div class="container">
+    <div class="hero-content">
+      <!-- Left -->
+      <div>
+        <div class="hero-eyebrow anim-hero-title">
+          <div class="dot"></div>
+          <span>Bangalore's Favourite Food Page</span>
+        </div>
+        <h1 class="hero-title anim-hero-sub">
+          We Find<br>
+          <em>Bangalore's</em><br>
+          Best Bites.
+        </h1>
+        <p class="hero-sub anim-hero-cta">
+          From hidden cafes to iconic restaurants — Food Scout curates the most aesthetic spots and creates scroll-stopping content for Bangalore's food scene.
+        </p>
+        <div class="hero-cta-group anim-hero-cta">
+          <a href="pages/portfolio.html" class="btn btn-primary">See Our Work →</a>
+          <a href="pages/services.html" class="btn btn-outline-light">Our Services</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num"><span data-count="50" data-suffix="+">0+</span></div>
+            <div class="hero-stat-label">Cafes Featured</div>
+          </div>
+          <div>
+            <div class="hero-stat-num"><span data-count="100" data-suffix="K+">0K+</span></div>
+            <div class="hero-stat-label">Reel Views</div>
+          </div>
+          <div>
+            <div class="hero-stat-num"><span data-count="12" data-suffix="+">0+</span></div>
+            <div class="hero-stat-label">Brand Clients</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Reel Mockup -->
+      <div class="hero-visual flex-center">
+        <div class="hero-visual-wrap">
+          <div class="reel-mockup anim-hero-img">
+            <div class="reel-mockup-notch"></div>
+            <div class="reel-mockup-inner">
+              <div class="reel-emoji">☕</div>
+              <div class="reel-mockup-label">Add Your Reel Here</div>
+            </div>
+            <div class="reel-badge">
+              <div class="reel-badge-views">▶ 42K</div>
+              <div class="reel-badge-title">Matteo Coffee Roasters</div>
+              <div class="reel-badge-sub">Indiranagar · Cafe</div>
+            </div>
+          </div>
+          <div class="reel-float-card likes">❤️ <span>12.4K</span> likes</div>
+          <div class="reel-float-card views">👁 <span>42K</span> views</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MARQUEE TICKER ── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <div class="marquee-item"><div class="marquee-dot"></div>Aesthetic Cafes</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Creative Reels</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Bangalore Food Guide</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Restaurant Page Management</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Social Media Growth</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Content Creation</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Food Scouting</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Brand Storytelling</div>
+  </div>
+</div>
+
+<!-- ── FEATURED IN ── -->
+<section class="featured-in">
+  <div class="container">
+    <div class="featured-in-inner">
+      <span class="featured-label">Trusted By</span>
+      <div class="featured-logos">
+        <span class="featured-logo-item">Cafe A</span>
+        <span class="featured-logo-item">Brew & Co.</span>
+        <span class="featured-logo-item">The Pantry</span>
+        <span class="featured-logo-item">Roast Room</span>
+        <span class="featured-logo-item">Bloom Bistro</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURED WORK ── -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-header">
+      <span class="overline">Our Work</span>
+      <h2 style="color:var(--cream);">Content that <em style="font-style:italic; color:var(--red);">stops the scroll</em></h2>
+      <p style="color:rgba(245,240,235,0.6); max-width:480px; margin-top:0.75rem;">Every reel we make is crafted to capture attention, tell a story, and bring more tables to your restaurant.</p>
+    </div>
+
+    <div class="work-strip reveal">
+      <div class="work-strip-item">
+        <div class="work-strip-placeholder">
+          <div class="emoji">🍵</div>
+          <span style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.15em;color:rgba(255,255,255,0.25);text-transform:uppercase;">Add Your Photo</span>
+        </div>
+        <div class="work-strip-overlay">
+          <h4>Matteo Coffee</h4>
+          <span>Indiranagar</span>
+        </div>
+      </div>
+      <div class="work-strip-item">
+        <div class="work-strip-placeholder">
+          <div class="emoji">🥞</div>
+          <span style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.15em;color:rgba(255,255,255,0.25);text-transform:uppercase;">Add Your Photo</span>
+        </div>
+        <div class="work-strip-overlay">
+          <h4>The Pantry</h4>
+          <span>Koramangala</span>
+        </div>
+      </div>
+      <div class="work-strip-item">
+        <div class="work-strip-placeholder">
+          <div class="emoji">🍜</div>
+          <span style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.15em;color:rgba(255,255,255,0.25);text-transform:uppercase;">Add Your Photo</span>
+        </div>
+        <div class="work-strip-overlay">
+          <h4>Bloom Bistro</h4>
+          <span>HSR Layout</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-xl">
+      <a href="pages/portfolio.html" class="btn btn-outline-light">View Full Portfolio →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="overline">Our Process</span>
+      <h2>From Scouting to <em class="display-text">Viral</em></h2>
+      <p style="max-width:480px; margin:0.75rem auto 0; color:var(--charcoal-60);">We handle everything — from finding the perfect angle to publishing content that actually grows your page.</p>
+    </div>
+
+    <div class="process-steps mt-xl">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <h4>Scout</h4>
+        <p>We visit your cafe, understand the vibe, and find what makes it uniquely Bangalore.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-1">
+        <div class="process-num">02</div>
+        <h4>Create</h4>
+        <p>Our team shoots, edits, and crafts reels that feel authentic and cinematic.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="process-num">03</div>
+        <h4>Publish</h4>
+        <p>Content goes live on our page and yours — optimised for reach and discovery.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="process-num">04</div>
+        <h4>Grow</h4>
+        <p>Watch footfall increase, followers grow, and your brand get the spotlight it deserves.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<section class="section--dark" style="padding: var(--space-2xl) 0;">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat-item">
+        <div class="stat-number" data-count="50" data-suffix="+">0+</div>
+        <div class="stat-label">Spots Featured</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="100" data-suffix="K+">0</div>
+        <div class="stat-label">Reel Views</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="12" data-suffix="+">0+</div>
+        <div class="stat-label">Brand Partners</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="98" data-suffix="%">0%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES PREVIEW ── -->
+<section class="section section--cream">
+  <div class="container">
+    <div class="section-header">
+      <span class="overline">What We Offer</span>
+      <h2>Choose Your <em class="display-text">Direction</em></h2>
+    </div>
+    <div class="grid-3 mt-lg">
+      <div class="service-card reveal">
+        <div class="service-icon">📸</div>
+        <h3>Feature Reel</h3>
+        <p>A single cinematic reel showcasing your space, food, and vibe — published on our page for maximum reach.</p>
+        <div class="service-price">₹5,000 <span>/ feature</span></div>
+      </div>
+      <div class="service-card reveal reveal-delay-1" style="border-color: var(--red); box-shadow: var(--shadow-red);">
+        <div class="tag tag--red" style="margin-bottom:0.75rem;">Most Popular</div>
+        <div class="service-icon">🚀</div>
+        <h3>Monthly Management</h3>
+        <p>Full Instagram page management — reels, stories, captions, scheduling, and engagement. Every month.</p>
+        <div class="service-price">₹15,000 <span>/ month</span></div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">🎯</div>
+        <h3>Campaign Package</h3>
+        <p>A focused content campaign for a launch, event, or seasonal push — strategy, creation, and execution.</p>
+        <div class="service-price">₹25,000 <span>/ campaign</span></div>
+      </div>
+    </div>
+    <div class="text-center mt-xl">
+      <a href="pages/services.html" class="btn btn-primary">See All Services →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS PREVIEW ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="overline">What Clients Say</span>
+      <h2>Loved by <em class="display-text">Bangalore's Best</em></h2>
+    </div>
+    <div class="grid-3 mt-lg">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">★★★★★</div>
+        <p>Food Scout made our cafe look absolutely stunning on Instagram. The reel got 35K+ views in the first week. We had tables booked out for two weekends straight!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SA</div>
+          <div class="testimonial-info">
+            <h5>Sanya Arora</h5>
+            <span>Owner, Brew & Co. · Koramangala</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">★★★★★</div>
+        <p>Young, creative team with a real eye for aesthetics. They understood our brand better than agencies that charged 5x more. Highly recommend for any cafe in Bangalore.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">RK</div>
+          <div class="testimonial-info">
+            <h5>Rohit Kumar</h5>
+            <span>Manager, The Pantry · Indiranagar</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">★★★★★</div>
+        <p>Monthly management package was a game-changer. Our Instagram went from 800 to 6,000 followers in 4 months. The content quality is genuinely top-tier.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">PM</div>
+          <div class="testimonial-info">
+            <h5>Priya Mehta</h5>
+            <span>Owner, Bloom Bistro · HSR Layout</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-xl">
+      <a href="pages/testimonials.html" class="btn btn-ghost">Read All Reviews <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ── INSTAGRAM FEED ── -->
+<section style="padding-bottom: var(--space-2xl);">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="overline">@foodscout.blr</span>
+      <h2>Follow our <em class="display-text">Journey</em></h2>
+    </div>
+    <div class="instagram-feed mt-lg reveal">
+      <a href="INSTAGRAM_URL" target="_blank" class="instagram-post">
+        <div class="instagram-post-placeholder">☕</div>
+        <div class="instagram-post-overlay">📸</div>
+      </a>
+      <a href="INSTAGRAM_URL" target="_blank" class="instagram-post">
+        <div class="instagram-post-placeholder">🥘</div>
+        <div class="instagram-post-overlay">📸</div>
+      </a>
+      <a href="INSTAGRAM_URL" target="_blank" class="instagram-post">
+        <div class="instagram-post-placeholder">🍰</div>
+        <div class="instagram-post-overlay">📸</div>
+      </a>
+      <a href="INSTAGRAM_URL" target="_blank" class="instagram-post">
+        <div class="instagram-post-placeholder">🫖</div>
+        <div class="instagram-post-overlay">📸</div>
+      </a>
+      <a href="INSTAGRAM_URL" target="_blank" class="instagram-post">
+        <div class="instagram-post-placeholder">🌮</div>
+        <div class="instagram-post-overlay">📸</div>
+      </a>
+      <a href="INSTAGRAM_URL" target="_blank" class="instagram-post">
+        <div class="instagram-post-placeholder">🍜</div>
+        <div class="instagram-post-overlay">📸</div>
+      </a>
+    </div>
+    <div class="text-center mt-lg">
+      <a href="INSTAGRAM_URL" target="_blank" class="btn btn-outline">Follow on Instagram ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BANNER ── -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Ready to put your cafe on the map?</h2>
+      <p>Let's create content that brings Bangalore's food lovers straight to your door.</p>
+      <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="pages/contact.html" class="btn" style="background:var(--white); color:var(--red); font-weight:600;">Get in Touch →</a>
+        <a href="pages/services.html" class="btn btn-outline-light">View Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Food Scout</div>
+        <p>Curating Bangalore's most aesthetic cafes and restaurants through creative content that connects food lovers with great spaces.</p>
+        <div class="footer-social">
+          <a href="INSTAGRAM_URL" target="_blank" title="Instagram">📷</a>
+          <a href="YOUTUBE_URL" target="_blank" title="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/portfolio.html">Portfolio</a></li>
+          <li><a href="pages/gallery.html">Gallery</a></li>
+          <li><a href="pages/blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="pages/services.html">Feature Reel</a></li>
+          <li><a href="pages/services.html">Monthly Management</a></li>
+          <li><a href="pages/services.html">Campaign Package</a></li>
+          <li><a href="pages/contact.html">Custom Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="pages/contact.html">Work With Us</a></li>
+          <li><a href="pages/testimonials.html">Client Reviews</a></li>
+          <li><a href="mailto:hello@foodscout.in">hello@foodscout.in</a></li>
+          <li><a href="#">Bangalore, KA</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Food Scout Bangalore. All rights reserved.</span>
+      <span>Made with ❤️ in Bangalore</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

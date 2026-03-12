@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Food Scout Bangalore | Cafe & Restaurant Reels</title>
+  <meta name="description" content="Explore Food Scout's portfolio of creative cafe and restaurant reels from Bangalore. See how we've helped local food businesses grow through stunning visual content." />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <style>
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-xl);
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1.2rem;
+      border: 1.5px solid var(--cream-dark);
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--charcoal-60);
+      background: var(--white);
+      transition: var(--trans-fast);
+      cursor: none;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      border-color: var(--red);
+      color: var(--red);
+      background: rgba(230,51,41,0.05);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+    }
+
+    @media (max-width: 768px) {
+      .portfolio-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .portfolio-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <span class="nav-logo-text">Food Scout</span>
+      <span class="nav-logo-sub">Bangalore</span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Blog</a>
+      <a href="testimonials.html">Reviews</a>
+      <a href="contact.html" class="nav-cta">Work With Us →</a>
+    </div>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-mobile">
+  <a href="../index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a>
+  <a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+  <a href="testimonials.html">Reviews</a><a href="contact.html">Work With Us →</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="overline">Our Work</span>
+    <h1 class="mt-sm">Portfolio</h1>
+    <p class="mt-sm">Reels, stories, and campaigns — a selection of our favourite work across Bangalore's best cafes and restaurants.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="cafe">Cafes</button>
+      <button class="filter-btn" data-filter="restaurant">Restaurants</button>
+      <button class="filter-btn" data-filter="reel">Reels</button>
+      <button class="filter-btn" data-filter="campaign">Campaigns</button>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- Card 1 -->
+      <div class="portfolio-card reveal" data-category="cafe reel">
+        <div class="portfolio-card-img-placeholder">
+          <div class="overlay-label">Add Thumbnail</div>
+        </div>
+        <div class="portfolio-card-body">
+          <span class="tag tag--red">Cafe · Reel</span>
+          <h4>Matteo Coffee Roasters</h4>
+          <p>A cinematic morning reel showcasing specialty brews and the cozy Indiranagar atmosphere.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">👁 42K views</span>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="portfolio-card reveal reveal-delay-1" data-category="cafe reel">
+        <div class="portfolio-card-img-placeholder">
+          <div class="overlay-label">Add Thumbnail</div>
+        </div>
+        <div class="portfolio-card-body">
+          <span class="tag tag--red">Cafe · Campaign</span>
+          <h4>The Pantry, Indiranagar</h4>
+          <p>Weekend brunch campaign with 3 reels and story series. Resulted in full bookings for 2 weeks.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">👁 35K views</span>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="portfolio-card reveal reveal-delay-2" data-category="restaurant">
+        <div class="portfolio-card-img-placeholder">
+          <div class="overlay-label">Add Thumbnail</div>
+        </div>
+        <div class="portfolio-card-body">
+          <span class="tag">Restaurant · Feature</span>
+          <h4>Bloom Bistro, HSR</h4>
+          <p>Page management client — monthly reels, stories, and engagement strategy.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">👁 28K views</span>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="portfolio-card reveal" data-category="cafe">
+        <div class="portfolio-card-img-placeholder"><div class="overlay-label">Add Thumbnail</div></div>
+        <div class="portfolio-card-body">
+          <span class="tag tag--red">Cafe · Reel</span>
+          <h4>Roast Room, Koramangala</h4>
+          <p>Sunlit Sunday vibes — a slow-motion pour reel that instantly went viral.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">👁 61K views</span>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="portfolio-card reveal reveal-delay-1" data-category="restaurant campaign">
+        <div class="portfolio-card-img-placeholder"><div class="overlay-label">Add Thumbnail</div></div>
+        <div class="portfolio-card-body">
+          <span class="tag">Restaurant · Campaign</span>
+          <h4>Spice Garden, Jayanagar</h4>
+          <p>Heritage South Indian cuisine, told through a beautiful 3-part story reel series.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">👁 19K views</span>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="portfolio-card reveal reveal-delay-2" data-category="cafe reel">
+        <div class="portfolio-card-img-placeholder"><div class="overlay-label">Add Thumbnail</div></div>
+        <div class="portfolio-card-body">
+          <span class="tag tag--red">Cafe · Feature</span>
+          <h4>Hidden Grounds, Whitefield</h4>
+          <p>Discovered before the crowd — a moody evening feature that put this hidden gem on the map.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">👁 33K views</span>
+          <a href="INSTAGRAM_URL" target="_blank" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Cards 7-9 (placeholder) -->
+      <div class="portfolio-card reveal" data-category="cafe">
+        <div class="portfolio-card-img-placeholder"><div class="overlay-label">Your Project Here</div></div>
+        <div class="portfolio-card-body">
+          <span class="tag">Coming Soon</span>
+          <h4>Your Cafe Name</h4>
+          <p>We'd love to feature your space next. Get in touch to be part of our next shoot.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">Your story</span>
+          <a href="contact.html" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Let's Talk →</a>
+        </div>
+      </div>
+      <div class="portfolio-card reveal reveal-delay-1" data-category="restaurant">
+        <div class="portfolio-card-img-placeholder"><div class="overlay-label">Your Project Here</div></div>
+        <div class="portfolio-card-body">
+          <span class="tag">Coming Soon</span>
+          <h4>Your Restaurant Name</h4>
+          <p>Have a restaurant with a story to tell? Let's create content that fills your tables.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">Your story</span>
+          <a href="contact.html" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Let's Talk →</a>
+        </div>
+      </div>
+      <div class="portfolio-card reveal reveal-delay-2" data-category="cafe">
+        <div class="portfolio-card-img-placeholder"><div class="overlay-label">Your Project Here</div></div>
+        <div class="portfolio-card-body">
+          <span class="tag">Coming Soon</span>
+          <h4>Next Collaboration</h4>
+          <p>We're always scouting Bangalore's newest and best. Reach out to be featured.</p>
+        </div>
+        <div class="portfolio-card-footer">
+          <span class="views">Your story</span>
+          <a href="contact.html" class="btn btn-ghost" style="padding:0; font-size:0.8rem;">Let's Talk →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Want your cafe in our portfolio?</h2>
+      <p>We shoot across all of Bangalore. Let's create something beautiful together.</p>
+      <a href="contact.html" class="btn" style="background:var(--white);color:var(--red);font-weight:600;">Book a Shoot →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo">Food Scout</div>
+        <p>Curating Bangalore's most aesthetic cafes through creative content.</p>
+        <div class="footer-social"><a href="INSTAGRAM_URL">📷</a><a href="YOUTUBE_URL">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Navigate</h5><ul>
+        <li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li><li><a href="gallery.html">Gallery</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Services</h5><ul>
+        <li><a href="services.html">Feature Reel</a></li><li><a href="services.html">Monthly Management</a></li>
+        <li><a href="services.html">Campaign Package</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="contact.html">Work With Us</a></li>
+        <li><a href="mailto:hello@foodscout.in">hello@foodscout.in</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Food Scout Bangalore.</span><span>Made with ❤️ in Bangalore</span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+  // Filter functionality
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.portfolio-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+
+      cards.forEach(card => {
+        const cats = card.dataset.category || '';
+        if (filter === 'all' || cats.includes(filter)) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>
